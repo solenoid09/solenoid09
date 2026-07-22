@@ -1,16 +1,64 @@
-## Hi there 👋
+# 👋🏻 Hey, Hi Visitors
 
-<!--
-**solenoid09/solenoid09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## I am **Subhrajeet-Mallick**
 
-Here are some ideas to get you started:
+### 👨🏾‍💻 AI/ML Engineer | Business/Data Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📜 About Me
+
+
+---
+
+## 🛠️ Tech Stack :
+
+|Category|Technologies|
+|---------|------------------------------------------------ |
+| **Programming** | Python, SQL, Bash |
+| **Data Manipulation** | NumPy, Pandas |
+| **Visualization** | Matplotlib, Cognos, Tableau, Power BI |
+| **Machine Learning** | Scikit-learn, XGBoost, LightGBM, CatBoost |
+| **Deep Learning** | PyTorch, TensorFlow, Keras |
+| **NLP** | Hugging Face Transformers, spaCy, NLTK |
+| **Computer Vision** | OpenCV, YOLO, Detectron2 |
+| **LLM & Generative AI** | LangChain, LlamaIndex, OpenAI APIs, Ollama, vLLM |
+| **Data Processing** | Apache Spark, Dask |
+| **Databases** | PostgreSQL, MySQL, MongoDB, Redis |
+| **Vector Databases** | FAISS, Milvus, Pinecone, ChromaDB |
+| **APIs** | FastAPI, Flask |
+| **MLOps** | MLflow, Weights & Biases, DVC |
+| **Containers** | Docker |
+| **Orchestration** | Kubernetes |
+| **Workflow Automation** | Apache Airflow |
+| **Version Control** | Git, GitHub |
+| **Cloud** | AWS, Azure, Google Cloud |
+| **CI/CD** | GitHub Actions |
+| **Monitoring** | Prometheus, Grafana, Evidently AI |
+| **Event streaming** | Kafka |
+
+---
+
+## 📊 GitHub Stats
+
+---
+
+## 🔥 Streak Stats
+- GFG - [GFG_Dashboar](https://www.geeksforgeeks.org/profile/user_7hp3e95xmb2?tab=activity)
+
+---
+
+## 🏆 Achievments
+
+---
+
+## 🚀 Featured Projects
+
+---
+
+## 📭 Lets Connect
+- 💼 **Portfolio**:
+- 🔗 **LinkedIn**: [LinkedIn](www.linkedin.com/in/subhrajeet-mallick-98991990)
+-  🧠 **GitHub**: [GitHub](https://github.com/solenoid09)
+-  📞 **Contact**: <a href="tel:+917377649819"> 📞 Call: +91 7377649819 </a>
+-  💬 **WhatsApp**: [Chat on WhatsApp](https://wa.me/917377649819)
