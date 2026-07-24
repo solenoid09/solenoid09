@@ -49,6 +49,7 @@
 ---
 
 ## 🏆 Achievments
+- [Py Coder](https://www.kaggle.com/certification/badges/subhrajeetmallick/30)
 
 ---
 
