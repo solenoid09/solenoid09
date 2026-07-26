@@ -50,9 +50,6 @@
 
 ## 🏆 Achievments
 - [Py Coder](https://www.kaggle.com/certification/badges/subhrajeetmallick/30)
-- <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="d9a43c37-5ea2-4a00-9570-7e37390c5076" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
-
----
 
 ## 🚀 Featured Projects
 
