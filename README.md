@@ -50,6 +50,7 @@
 
 ## 🏆 Achievments
 - [Py Coder](https://www.kaggle.com/certification/badges/subhrajeetmallick/30)
+- [LF Badge](https://www.credly.com/badges/d9a43c37-5ea2-4a00-9570-7e37390c5076/public_url)
 
 ## 🚀 Featured Projects
 
